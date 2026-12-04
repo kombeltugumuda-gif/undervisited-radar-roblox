@@ -69,3 +69,7 @@ there are no network calls, and a case takes about 0.1 s (limit 2 s).
 - `model.json` — the fitted gradient-boosted trees plus bin thresholds
   (a text data file read by `main.py`).
 - `LICENSE` — MIT. `.makefun/owner.json` — the wallet claim file.
+
+## Submission
+
+Entry by [@blank56](https://make.fun/u/blank56) — built and recorded under a sealed make.fun session.
